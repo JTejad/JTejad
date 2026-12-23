@@ -14,7 +14,7 @@ Implementé validación de identidad con **reconocimiento facial y prueba de vid
 
 Siempre me interesaron el **análisis de datos** y el **trading**: uso Python para buscar patrones y poner a prueba ideas con datos reales.
 
-También ayudo a mi familia con su emprendimiento, **Bidonar**.
+También ayudo a mi familia con su emprendimiento, **[Bidonar](https://bidonar.com.ar/)**.
 
 <br clear="both" />
 
@@ -33,12 +33,10 @@ También ayudo a mi familia con su emprendimiento, **Bidonar**.
 
 ### Proyectos
 
-<!-- TODO: cuando tengas la URL de Bidonar, envolver su imagen en <a href="https://tu-dominio">...</a> -->
-
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <img src="./assets/bidonar.svg" alt="Bidonar" width="100%" />
+      <a href="https://bidonar.com.ar/"><img src="./assets/bidonar.svg" alt="Bidonar" width="100%" /></a>
       <br /><strong>Bidonar</strong><br />
       La web del emprendimiento de bidones de mi familia<br />
       <sub>Sitio en producción</sub>
